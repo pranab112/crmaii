@@ -1,0 +1,5 @@
+{
+  "name": "CRM Code Visionary",
+  "description": "Analyzes CRM code to generate a step-by-step visual screenshot tour with AI-generated voice explanations.",
+  "requestFramePermissions": []
+}
